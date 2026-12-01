@@ -2,9 +2,12 @@
 
 Consistent UI on any screen.
 
-ui-scaler keeps designs consistent and speeds up development. Build your interface at a single resolution and it scales your `sizes`, `paddings`, `margins`, `font-sizes` and more across all screen resolutions.
+ui-scaler keeps designs consistent and speeds up development by scaling the webpage `sizes`, `paddings`, `margins`, `font-sizes` and more across all screen resolutions.
 
-It removes the need for sizing media queries, works with any framework that uses the **rem unit**, and respects web accessibility. Set it up with a single function call.
+- It removes the need for sizing media queries and clamps
+- It works with any project that uses the **rem unit**
+- It respects web accessibility
+- Set it up with a single function call.
 
 In practice:
 
