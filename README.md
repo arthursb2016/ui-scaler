@@ -1,11 +1,15 @@
 # ui-scaler
 
-Build your interface at a single resolution and let `ui-scaler` scale your `sizes`, `paddings`, `margins`, `font-sizes` and more across all screen resolutions. It works with a single line of code and pairs well with any library or framework that uses the **rem unit**.
+Consistent UI on any screen.
+
+ui-scaler keeps designs consistent and speeds up development. Build your interface at a single resolution and it scales your `sizes`, `paddings`, `margins`, `font-sizes` and more across all screen resolutions.
+
+It removes the need for sizing media queries, works with any framework that uses the **rem unit**, and respects web accessibility. Set it up with a single function call.
 
 In practice:
 
-- Build your interface once for desktop (landscape) and it will look consistent across all desktop resolutions;
-- Build your interface once for mobile (portrait) and it will look consistent across all mobile resolutions.
+- Build the interface once for desktop (landscape) and it will look consistent across all desktop resolutions;
+- Adjust the interface once for mobile (portrait) and it will look consistent across all mobile resolutions.
 
 ## Demo
 
