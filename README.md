@@ -24,7 +24,7 @@ In practice:
 - Browser games and interactive canvases
 - Dashboards and control panels
 - Marketing and landing pages
-- Full-width base layouts 
+- Full-width base layout applications
 
 ## Usage
 
