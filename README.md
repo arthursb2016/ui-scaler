@@ -2,10 +2,10 @@
 
 Consistent UI on any screen.
 
-ui-scaler keeps designs consistent and speeds up development by scaling the webpage `sizes`, `paddings`, `margins`, `font-sizes` and more across all screen resolutions.
+ui-scaler keeps designs consistent and speeds up development by scaling the webpage sizing styles.
 
 - It removes the need for sizing media queries and clamps
-- It works with any project that uses the **rem unit**
+- It works with any project that uses the **rem** unit
 - It respects web accessibility
 - Set it up with a single function call.
 
@@ -17,6 +17,14 @@ In practice:
 ## Demo
 
 ![ui-scaler demo](https://lnx-tech.atl1.cdn.digitaloceanspaces.com/open-source/ui-scaler/demos/coffee-shop-ui-scaler-demo.gif)
+
+## Best use cases
+
+- Kiosks, digital signage, and TV apps
+- Browser games and interactive canvases
+- Dashboards and control panels
+- Marketing and landing pages
+- Full-width base layouts 
 
 ## Usage
 
